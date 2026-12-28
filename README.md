@@ -32,9 +32,36 @@
 
 <br/>
 
+<details>
+<summary><code>05 // INTERACTIVE  ·  OPEN STUDIO LOG &amp; WORKFLOW NOTES</code></summary>
+<br/>
+
+```text
+SESSION   :: crispynale@astana (UTC+5)
+MODE      :: visual_art × real_time_ai
+----------------------------------------------------------------------
+[3D / VFX]   Blender + Houdini → DAZ Genesis 9 → ARKit 52 → Three.js
+[AI / RAG]   BM25 + multilingual-e5-large + bge-reranker-v2-m3
+             Local inference via Ollama (Gemma / Qwen) + Azure GPT-4o
+[SYSTEMS]    FastAPI microservices · Chrome MV3 · C# / Win32 hooks
+[CURRENT]    Scaling AVARA · MSc thesis defense (AITU) · cultural 3D
+----------------------------------------------------------------------
+> try_live:  https://avara-ten.vercel.app
+```
+
+</details>
+
+<br/>
+
 <p align="center">
-  <a href="https://avara-ten.vercel.app"><img src="./assets/btn-avara.svg" alt="AVARA Live Demo" width="24.1%" /></a>
-  <a href="https://www.behance.net/crispynale"><img src="./assets/btn-behance.svg" alt="Behance" width="24.1%" /></a>
-  <a href="https://www.youtube.com/@crispynale"><img src="./assets/btn-youtube.svg" alt="YouTube" width="24.1%" /></a>
-  <a href="https://www.instagram.com/crispynale/"><img src="./assets/btn-instagram.svg" alt="Instagram" width="24.1%" /></a>
+  <a href="https://avara-ten.vercel.app"><img src="./assets/tile-avara.svg" alt="AVARA Live Demo" width="24.1%" /></a>
+  <a href="https://www.behance.net/crispynale"><img src="./assets/tile-behance.svg" alt="Behance" width="24.1%" /></a>
+  <a href="https://www.youtube.com/@crispynale"><img src="./assets/tile-youtube.svg" alt="YouTube" width="24.1%" /></a>
+  <a href="https://www.instagram.com/crispynale/"><img src="./assets/tile-instagram.svg" alt="Instagram" width="24.1%" /></a>
 </p>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/studio-pulse.svg" alt="Studio telemetry pulse footer" width="100%" />
+</div>
