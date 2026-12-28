@@ -32,11 +32,21 @@
 
 <br/>
 
+<!-- GAME_START -->
 <div align="center">
-  <a href="https://crispynale.github.io">
-    <img src="./assets/v2/portal-3d.svg" alt="Launch Interactive 3D WebGL Space — crispynale.github.io" width="100%" />
-  </a>
+  <img src="./assets/v2/game/header.svg" alt="Playable 3x3 Matrix vs Nika" width="100%" />
 </div>
+
+<p align="center">
+  <a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AA1&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+A1+against+Nika!"><img src="./assets/v2/game/cell-empty-A1.svg" alt="Play A1" width="132" /></a>&nbsp;&nbsp;<a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AA2&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+A2+against+Nika!"><img src="./assets/v2/game/cell-empty-A2.svg" alt="Play A2" width="132" /></a>&nbsp;&nbsp;<a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AA3&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+A3+against+Nika!"><img src="./assets/v2/game/cell-empty-A3.svg" alt="Play A3" width="132" /></a><br/>
+  <a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AB1&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+B1+against+Nika!"><img src="./assets/v2/game/cell-empty-B1.svg" alt="Play B1" width="132" /></a>&nbsp;&nbsp;<a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AB2&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+B2+against+Nika!"><img src="./assets/v2/game/cell-empty-B2.svg" alt="Play B2" width="132" /></a>&nbsp;&nbsp;<a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AB3&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+B3+against+Nika!"><img src="./assets/v2/game/cell-empty-B3.svg" alt="Play B3" width="132" /></a><br/>
+  <a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AC1&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+C1+against+Nika!"><img src="./assets/v2/game/cell-empty-C1.svg" alt="Play C1" width="132" /></a>&nbsp;&nbsp;<a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AC2&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+C2+against+Nika!"><img src="./assets/v2/game/cell-empty-C2.svg" alt="Play C2" width="132" /></a>&nbsp;&nbsp;<a href="https://github.com/crispynale/crispynale/issues/new?title=move%3AC3&body=Click+%22Create%22+to+place+your+%E2%9C%95+at+C3+against+Nika!"><img src="./assets/v2/game/cell-empty-C3.svg" alt="Play C3" width="132" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/crispynale/crispynale/issues/new?title=move%3Areset&body=Click+%22Create%22+to+reset+the+3x3+board!"><img src="./assets/v2/game/btn-reset.svg" alt="Reset Board" width="156" /></a>
+</p>
+<!-- GAME_END -->
 
 <br/>
 
