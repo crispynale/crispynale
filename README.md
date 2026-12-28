@@ -1,36 +1,34 @@
 <div align="center">
-  <img src="./assets/hero-banner.webp" alt="Parametric Shanyrak — Tagir Suleimanov Visual Artist & AI Systems Developer" width="100%" />
-  <br/>
-  <sub><code>TAGIR SULEIMANOV  ·  VISUAL ARTIST × AI SYSTEMS DEVELOPER  ·  ALMATY, KAZAKHSTAN</code></sub>
+  <img src="./assets/hero-banner.webp" alt="crispynale — 3D Blender Banner" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/neofetch.svg" alt="crispynale terminal identity manifest" width="100%" />
+  <img src="./assets/director-dossier.svg" alt="Tagir Suleimanov — Director Dossier & Timeline" width="100%" />
 </div>
 
 <br/>
 
-### `01 // flagship_system` — [AVARA](https://avara-ten.vercel.app)
+<img src="./assets/sec-01-flagship.svg" alt="01 Flagship System" width="100%" />
 
-> Real-time conversational 3D AI avatar platform built **solo**. Features **Nika** (DAZ Genesis 9) driven by **ARKit 52 blendshape lipsync at 60 fps**, connected to a multilingual hybrid RAG knowledge base, Azure GPT-4o / local Ollama models, and real-time STT/TTS — shipped as both a web app and an embeddable Chrome MV3 widget.
+> **[AVARA](https://avara-ten.vercel.app)** — Real-time conversational 3D AI avatar platform built **solo**. Features **Nika** (DAZ Genesis 9) driven by **ARKit 52 blendshape lipsync at 60 fps**, connected to a multilingual hybrid RAG knowledge base, Azure GPT-4o / local Ollama models, and real-time STT/TTS — shipped as both a web app and an embeddable Chrome MV3 widget.
 
 <div align="center">
   <img src="./assets/avara-pipeline.svg" alt="AVARA Real-Time 3D AI Avatar Node Graph" width="100%" />
 </div>
 
 <p align="center">
-  <a href="https://avara-ten.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-avara--ten.vercel.app-161b22?style=flat-square&labelColor=0d1117&color=238636" alt="AVARA Live Demo"/></a>
-  <a href="https://github.com/crispynale/AVARA-Widget"><img src="https://img.shields.io/badge/REPO-AVARA--Widget-161b22?style=flat-square&labelColor=0d1117&logo=github&logoColor=79c0ff" alt="AVARA Widget Repo"/></a>
-  <a href="https://github.com/crispynale/rag_lab"><img src="https://img.shields.io/badge/RESEARCH-rag__lab_(MSc_Thesis)-161b22?style=flat-square&labelColor=0d1117&logo=github&logoColor=d2a8ff" alt="rag_lab Repo"/></a>
+  <a href="https://avara-ten.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-avara--ten.vercel.app-d1fe17?style=flat-square&labelColor=09090b" alt="AVARA Live Demo"/></a>
+  <a href="https://github.com/crispynale/AVARA-Widget"><img src="https://img.shields.io/badge/REPO-AVARA--Widget-18181b?style=flat-square&labelColor=09090b&logo=github&logoColor=7ab8ff" alt="AVARA Widget Repo"/></a>
+  <a href="https://github.com/crispynale/rag_lab"><img src="https://img.shields.io/badge/RESEARCH-rag__lab_(MSc_Thesis)-18181b?style=flat-square&labelColor=09090b&logo=github&logoColor=d1fe17" alt="rag_lab Repo"/></a>
 </p>
 
 <br/>
 
-### `02 // selected_builds`
+<img src="./assets/sec-02-builds.svg" alt="02 Selected Builds" width="100%" />
 
-| Project | Domain | What it does |
+| Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[AVARA-Widget](https://github.com/crispynale/AVARA-Widget)** | `React` · `Three.js` · `MV3` | Embeddable 3D AI avatar widget & Chrome extension with real-time WebGL rendering and FastAPI backend. |
 | **[rag_lab](https://github.com/crispynale/rag_lab)** | `Python` · `FastAPI` · `RAG` | MSc thesis corporate multilingual RAG (**RU / EN / KK**): hybrid `BM25 + E5-large + bge-reranker-v2-m3`, prompt-injection guard & RBAC, local Ollama + cloud modes. |
@@ -38,18 +36,18 @@
 
 <br/>
 
-### `03 // toolchain`
+<img src="./assets/sec-03-stack.svg" alt="03 Toolchain" width="100%" />
 
 | Layer | Technologies |
 | :--- | :--- |
-| **`3D & VFX`** | ![Blender](https://img.shields.io/badge/Blender-111723?style=flat-square&logo=blender&logoColor=E87D0D) ![Houdini](https://img.shields.io/badge/Houdini-111723?style=flat-square&logo=houdini&logoColor=FF4713) ![After Effects](https://img.shields.io/badge/After_Effects-111723?style=flat-square&logo=adobeaftereffects&logoColor=9999FF) ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-111723?style=flat-square&logo=davinciresolve&logoColor=79c0ff) ![Three.js](https://img.shields.io/badge/Three.js-111723?style=flat-square&logo=threedotjs&logoColor=f0f6fc) |
-| **`AI & RAG`** | ![Python](https://img.shields.io/badge/Python-111723?style=flat-square&logo=python&logoColor=58a6ff) ![FastAPI](https://img.shields.io/badge/FastAPI-111723?style=flat-square&logo=fastapi&logoColor=3fb950) ![Azure AI](https://img.shields.io/badge/Azure_AI-111723?style=flat-square&logo=microsoftazure&logoColor=58a6ff) ![Ollama](https://img.shields.io/badge/Ollama-111723?style=flat-square&logo=ollama&logoColor=f0f6fc) ![Whisper](https://img.shields.io/badge/Whisper_/_ElevenLabs-111723?style=flat-square&logoColor=d2a8ff) |
-| **`Web & UI`** | ![React](https://img.shields.io/badge/React-111723?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-111723?style=flat-square&logo=typescript&logoColor=58a6ff) ![Next.js](https://img.shields.io/badge/Next.js-111723?style=flat-square&logo=nextdotjs&logoColor=f0f6fc) ![Tailwind](https://img.shields.io/badge/Tailwind-111723?style=flat-square&logo=tailwindcss&logoColor=38bdf8) ![Docker](https://img.shields.io/badge/Docker-111723?style=flat-square&logo=docker&logoColor=58a6ff) |
-| **`Systems & GameDev`** | ![Unity](https://img.shields.io/badge/Unity-111723?style=flat-square&logo=unity&logoColor=f0f6fc) ![C#](https://img.shields.io/badge/C%23-111723?style=flat-square&logo=dotnet&logoColor=bc8cff) ![Win32](https://img.shields.io/badge/Win32_API-111723?style=flat-square&logo=windows&logoColor=79c0ff) ![Git](https://img.shields.io/badge/Git-111723?style=flat-square&logo=git&logoColor=f05032) |
+| **`3D & VFX`** | ![Blender](https://img.shields.io/badge/Blender-111114?style=flat-square&logo=blender&logoColor=E87D0D) ![Houdini](https://img.shields.io/badge/Houdini-111114?style=flat-square&logo=houdini&logoColor=FF4713) ![After Effects](https://img.shields.io/badge/After_Effects-111114?style=flat-square&logo=adobeaftereffects&logoColor=9999FF) ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-111114?style=flat-square&logo=davinciresolve&logoColor=7ab8ff) ![Three.js](https://img.shields.io/badge/Three.js-111114?style=flat-square&logo=threedotjs&logoColor=fafafa) |
+| **`AI & RAG`** | ![Python](https://img.shields.io/badge/Python-111114?style=flat-square&logo=python&logoColor=7ab8ff) ![FastAPI](https://img.shields.io/badge/FastAPI-111114?style=flat-square&logo=fastapi&logoColor=d1fe17) ![Azure AI](https://img.shields.io/badge/Azure_AI-111114?style=flat-square&logo=microsoftazure&logoColor=7ab8ff) ![Ollama](https://img.shields.io/badge/Ollama-111114?style=flat-square&logo=ollama&logoColor=fafafa) ![Whisper](https://img.shields.io/badge/Whisper_/_ElevenLabs-111114?style=flat-square&logoColor=d1fe17) |
+| **`Web & UI`** | ![React](https://img.shields.io/badge/React-111114?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-111114?style=flat-square&logo=typescript&logoColor=7ab8ff) ![Next.js](https://img.shields.io/badge/Next.js-111114?style=flat-square&logo=nextdotjs&logoColor=fafafa) ![Tailwind](https://img.shields.io/badge/Tailwind-111114?style=flat-square&logo=tailwindcss&logoColor=38bdf8) ![Docker](https://img.shields.io/badge/Docker-111114?style=flat-square&logo=docker&logoColor=7ab8ff) |
+| **`Systems & GameDev`** | ![Unity](https://img.shields.io/badge/Unity-111114?style=flat-square&logo=unity&logoColor=fafafa) ![C#](https://img.shields.io/badge/C%23-111114?style=flat-square&logo=dotnet&logoColor=d1fe17) ![Win32](https://img.shields.io/badge/Win32_API-111114?style=flat-square&logo=windows&logoColor=7ab8ff) ![Git](https://img.shields.io/badge/Git-111114?style=flat-square&logo=git&logoColor=f05032) |
 
 <br/>
 
-### `04 // shipped_beyond_code`
+<img src="./assets/sec-04-credits.svg" alt="04 Beyond Code" width="100%" />
 
 ```text
 [FILM]      Aksak Kulan          ──  Animated film · 1st Place, Narxoz University Festival
@@ -61,17 +59,17 @@
 
 <br/>
 
-### `05 // signal`
+<img src="./assets/sec-05-signal.svg" alt="05 Channels" width="100%" />
 
 <p align="center">
-  <a href="https://www.behance.net/crispynale"><img src="https://img.shields.io/badge/Behance-crispynale-111723?style=for-the-badge&logo=behance&logoColor=58a6ff&labelColor=0d1117" alt="Behance"/></a>
-  <a href="https://www.youtube.com/@crispynale"><img src="https://img.shields.io/badge/YouTube-@crispynale-111723?style=for-the-badge&logo=youtube&logoColor=ff5f56&labelColor=0d1117" alt="YouTube"/></a>
-  <a href="https://www.instagram.com/crispynale/"><img src="https://img.shields.io/badge/Instagram-@crispynale-111723?style=for-the-badge&logo=instagram&logoColor=f778ba&labelColor=0d1117" alt="Instagram"/></a>
-  <a href="https://avara-ten.vercel.app"><img src="https://img.shields.io/badge/AVARA-Live_Demo-111723?style=for-the-badge&logo=vercel&logoColor=56d364&labelColor=0d1117" alt="AVARA Demo"/></a>
+  <a href="https://www.behance.net/crispynale"><img src="https://img.shields.io/badge/Behance-crispynale-111114?style=for-the-badge&logo=behance&logoColor=7ab8ff&labelColor=09090b" alt="Behance"/></a>
+  <a href="https://www.youtube.com/@crispynale"><img src="https://img.shields.io/badge/YouTube-@crispynale-111114?style=for-the-badge&logo=youtube&logoColor=fafafa&labelColor=09090b" alt="YouTube"/></a>
+  <a href="https://www.instagram.com/crispynale/"><img src="https://img.shields.io/badge/Instagram-@crispynale-111114?style=for-the-badge&logo=instagram&logoColor=fafafa&labelColor=09090b" alt="Instagram"/></a>
+  <a href="https://avara-ten.vercel.app"><img src="https://img.shields.io/badge/AVARA-Live_Demo-d1fe17?style=for-the-badge&logo=vercel&logoColor=d1fe17&labelColor=09090b" alt="AVARA Demo"/></a>
 </p>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer-signal.svg" alt="EOF crispynale" width="100%" />
+  <img src="./assets/footer-signal.svg" alt="End of reel crispynale" width="100%" />
 </div>
