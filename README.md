@@ -1,131 +1,75 @@
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&height=40&lines=hey%2C+i%27m+tagir+%F0%9F%91%8B;VFX+%E2%86%92+3D+%E2%86%92+Motion+%E2%86%92+Game+Dev+%E2%86%92+AI%2FWeb;building+conversational+AI+avatars;Kazakhstan+%F0%9F%87%B0%F0%9F%87%BF+%C2%B7+too+many+projects%2C+zero+regrets)](https://readme-typing-svg.demolab.com)
-
-<br/>
-
-![](https://img.shields.io/badge/Focus-AI%20Avatars-58a6ff?style=flat-square&labelColor=0d1117)
-![](https://img.shields.io/badge/Location-Kazakhstan%20%F0%9F%87%B0%F0%9F%87%BF-3fb950?style=flat-square&labelColor=0d1117)
-![](https://img.shields.io/badge/Background-VFX%20%2B%20Code-bc8cff?style=flat-square&labelColor=0d1117)
-![](https://img.shields.io/badge/Status-Too%20many%20projects-ff6b35?style=flat-square&labelColor=0d1117)
-
+  <img src="./assets/hero-banner.svg" alt="Tagir Suleimanov — Visual Artist & AI Systems Developer" width="100%" />
 </div>
 
----
-
-## 🧑‍💻 about me
-
-Multimedia Sciences grad from **Suleyman Demirel University** (Kazakhstan).
-I exist somewhere between creative and technical — bad at both, somehow pull things off.
-
-```
-VFX  →  3D Animation  →  Motion Design  →  Game Dev  →  AI / Web Engineering
-```
-
-Big interest in **Kazakh cultural storytelling** as a creative theme — there's a lot of untapped territory there.
-
----
-
-## 🤖 flagship project
-
-<table>
-<tr>
-<td>
-
-### [AVARA](https://avara-ten.vercel.app) — AI Avatar Platform
-
-Real-time 3D avatar (DAZ Genesis 9) · ARKit blendshape lipsync at **60fps**
-Azure GPT-4o · RAG knowledge base · Speech STT/TTS
-
-Character named **Nika** who literally moves her face when she talks.
-Built **solo** — React + Three.js + FastAPI.
-
-</td>
-<td align="center" width="220">
-
-![](https://img.shields.io/badge/%F0%9F%8F%86_Top_10-Red%20Bull%20Basement%20KZ%202026-d29922?style=for-the-badge&labelColor=161b22)
-
-![](https://img.shields.io/badge/%F0%9F%A5%88_Top_2-Decentrathon%205.0%20GovTech-58a6ff?style=for-the-badge&labelColor=161b22)
-
-[![Live Demo](https://img.shields.io/badge/%F0%9F%8C%90_Live_Demo-avara--ten.vercel.app-3fb950?style=for-the-badge&labelColor=161b22)](https://avara-ten.vercel.app)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠 stack
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/>
-</p>
-
-<details>
-<summary><b>full breakdown</b></summary>
 <br/>
 
-| Layer | Tools |
-|---|---|
-| **Frontend** | React · Three.js · TypeScript · Next.js · Tailwind |
-| **Backend** | FastAPI · Python · Azure AI (GPT-4o · STT/TTS · AI Search) |
-| **3D / VFX** | Blender · Houdini · After Effects · DaVinci Resolve |
-| **Game Dev** | Unity · C# |
-| **AI / Local** | Ollama · Gemma · Whisper · ElevenLabs |
+<div align="center">
+  <img src="./assets/neofetch.svg" alt="crispynale terminal profile" width="100%" />
+</div>
 
-</details>
+<br/>
 
----
+### `01 // flagship_system` — [AVARA](https://avara-ten.vercel.app)
 
-## 🏆 shipped beyond code
+> Real-time conversational 3D AI avatar platform built **solo**. Features **Nika** (DAZ Genesis 9) driven by **ARKit 52 blendshape lipsync at 60 fps**, connected to a multilingual hybrid RAG knowledge base, Azure GPT-4o / local Ollama models, and real-time STT/TTS — shipped as both a web app and an embeddable Chrome MV3 widget.
 
-<table>
-<tr>
-<td align="center" width="60">🎬</td>
-<td><b>Aksak Kulan</b> — animated film · <b>1st place</b> Narxoz University festival</td>
-</tr>
-<tr>
-<td align="center">🏛</td>
-<td><b>Ancient Futures</b> — parametric yurt · International design exhibition</td>
-</tr>
-<tr>
-<td align="center">🎥</td>
-<td><b>VFX Volunteer</b> — SDU × Freedom Holding Corp events</td>
-</tr>
-<tr>
-<td align="center">🕹</td>
-<td><b>Game Dev Showreel</b> — Unity · various jam projects</td>
-</tr>
-<tr>
-<td align="center">📐</td>
-<td><b>VR Research</b> — AI avatar in Meta Quest 2 · 25 participants · ITQ M=80.9/105</td>
-</tr>
-</table>
-
----
-
-## 🔗 find me
+<div align="center">
+  <img src="./assets/avara-pipeline.svg" alt="AVARA Real-Time 3D AI Avatar Architecture Pipeline" width="100%" />
+</div>
 
 <p align="center">
-<a href="https://www.behance.net/crispynale"><img src="https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white"/></a>&nbsp;
-<a href="https://www.youtube.com/@crispynale"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>&nbsp;
-<a href="https://www.instagram.com/crispynale/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>&nbsp;
-<a href="https://avara-ten.vercel.app"><img src="https://img.shields.io/badge/AVARA_demo-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://avara-ten.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-avara--ten.vercel.app-3fb950?style=flat-square&labelColor=0d1117" alt="AVARA Live Demo"/></a>
+  <a href="https://github.com/crispynale/AVARA-Widget"><img src="https://img.shields.io/badge/REPO-AVARA--Widget-58a6ff?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" alt="AVARA Widget Repo"/></a>
+  <a href="https://github.com/crispynale/rag_lab"><img src="https://img.shields.io/badge/RESEARCH-rag__lab_(MSc_Thesis)-bc8cff?style=flat-square&labelColor=0d1117&logo=github&logoColor=white" alt="rag_lab Repo"/></a>
+</p>
+
+<br/>
+
+### `02 // selected_builds`
+
+| Project | Domain | What it does |
+| :--- | :--- | :--- |
+| **[AVARA-Widget](https://github.com/crispynale/AVARA-Widget)** | `React` · `Three.js` · `MV3` | Embeddable 3D AI avatar widget & Chrome extension with real-time WebGL rendering and FastAPI backend. |
+| **[rag_lab](https://github.com/crispynale/rag_lab)** | `Python` · `FastAPI` · `RAG` | MSc thesis corporate multilingual RAG (**RU / EN / KK**): hybrid `BM25 + E5-large + bge-reranker-v2-m3`, prompt-injection guard & RBAC, local Ollama + cloud modes. |
+| **[Inverse](https://github.com/crispynale/Inverse)** | `C#` · `Win32` · `Tray` | Lightweight Windows tray utility using low-level keyboard hooks to invert EN/RU layout on the fly (hotkeys + smart auto-switch). |
+
+<br/>
+
+### `03 // toolchain`
+
+| Layer | Technologies |
+| :--- | :--- |
+| **`3D & VFX`** | ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) ![Houdini](https://img.shields.io/badge/Houdini-FF4713?style=flat-square&logo=houdini&logoColor=white) ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=111) ![DaVinci Resolve](https://img.shields.io/badge/DaVinci_Resolve-233A51?style=flat-square&logo=davinciresolve&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-161b22?style=flat-square&logo=threedotjs&logoColor=white) |
+| **`AI & RAG`** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Azure AI](https://img.shields.io/badge/Azure_AI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-161b22?style=flat-square&logo=ollama&logoColor=white) ![Whisper](https://img.shields.io/badge/Whisper_/_ElevenLabs-6e40c9?style=flat-square) |
+| **`Web & UI`** | ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **`Systems & GameDev`** | ![Unity](https://img.shields.io/badge/Unity-161b22?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Win32](https://img.shields.io/badge/Win32_API-0078D6?style=flat-square&logo=windows&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+
+<br/>
+
+### `04 // shipped_beyond_code`
+
+```text
+[FILM]      Aksak Kulan          ──  Animated film · 1st Place, Narxoz University Festival
+[DESIGN]    Ancient Futures      ──  Parametric yurt · International Design Exhibition
+[RESEARCH]  VR Presence Study    ──  AI avatar in Meta Quest 2 · n=25 · ITQ M = 80.9 / 105
+[VFX]       Live Event Visuals   ──  VFX Volunteer · SDU × Freedom Holding Corp
+[GAMEDEV]   Unity Showreel       ──  Interactive prototypes & game jam builds
+```
+
+<br/>
+
+### `05 // signal`
+
+<p align="center">
+  <a href="https://www.behance.net/crispynale"><img src="https://img.shields.io/badge/Behance-crispynale-1769ff?style=for-the-badge&logo=behance&logoColor=white&labelColor=0d1117" alt="Behance"/></a>
+  <a href="https://www.youtube.com/@crispynale"><img src="https://img.shields.io/badge/YouTube-@crispynale-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube"/></a>
+  <a href="https://www.instagram.com/crispynale/"><img src="https://img.shields.io/badge/Instagram-@crispynale-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram"/></a>
+  <a href="https://avara-ten.vercel.app"><img src="https://img.shields.io/badge/AVARA-Live_Demo-3fb950?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="AVARA Demo"/></a>
 </p>
 
 <br/>
 
 <div align="center">
-
-![](https://img.shields.io/badge/currently-finishing%20bachelor's%20%C2%B7%20AITU%20master's%20%C2%B7%20shipping%20AVARA-8b949e?style=flat-square&labelColor=161b22)
-
+  <img src="./assets/footer-signal.svg" alt="EOF crispynale" width="100%" />
 </div>

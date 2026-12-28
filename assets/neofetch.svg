@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="900" height="296" role="img" aria-label="Terminal profile neofetch for crispynale">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .blink { animation: blink 1.15s steps(1, end) infinite; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.45; }
+      }
+    </style>
+  </defs>
+
+  <!-- Terminal Window -->
+  <rect x="1" y="1" width="898" height="294" rx="12" fill="#0d1117" stroke="#212836" stroke-width="1.2"/>
+
+  <!-- Titlebar -->
+  <path d="M1 13 C1 6.4 6.4 1 13 1 H887 C893.6 1 899 6.4 899 13 V34 H1 Z" fill="#141b26"/>
+  <line x1="1" y1="34" x2="899" y2="34" stroke="#212836" stroke-width="1"/>
+  <circle cx="22" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="450" y="22" text-anchor="middle" class="mono" font-size="11.5" fill="#8b949e">crispynale@almaty: ~ — zsh</text>
+
+  <!-- Prompt -->
+  <text x="26" y="60" class="mono" font-size="12.5" fill="#3fb950">❯</text>
+  <text x="42" y="60" class="mono" font-size="12.5" fill="#f0f6fc">neofetch <tspan fill="#79c0ff">--profile</tspan> <tspan fill="#8b949e">--no-stats</tspan></text>
+  <rect x="268" y="49" width="7" height="14" fill="#58a6ff" class="blink"/>
+
+  <!-- Left Sigil Panel (Geometric Isometric Cube / Prism) -->
+  <g transform="translate(42, 82)">
+    <rect x="0" y="0" width="184" height="184" rx="10" fill="#101622" stroke="#1e2738" stroke-width="1"/>
+    <!-- Isometric wireframe cube -->
+    <g transform="translate(92, 84)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Outer Hexagon -->
+      <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" stroke="#58a6ff" stroke-width="1.5"/>
+      <!-- Inner Hexagon -->
+      <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" stroke="#bc8cff" stroke-width="1.2" class="pulse"/>
+      <!-- Isometric Axes -->
+      <line x1="0" y1="-54" x2="0" y2="0" stroke="#58a6ff" stroke-width="1" opacity="0.7"/>
+      <line x1="47" y1="27" x2="0" y2="0" stroke="#58a6ff" stroke-width="1" opacity="0.7"/>
+      <line x1="-47" y1="27" x2="0" y2="0" stroke="#58a6ff" stroke-width="1" opacity="0.7"/>
+      <!-- Diagonal accent ribs -->
+      <line x1="0" y1="54" x2="0" y2="28" stroke="#d29922" stroke-width="1.2"/>
+      <line x1="47" y1="-27" x2="24" y2="-14" stroke="#d29922" stroke-width="1.2"/>
+      <line x1="-47" y1="-27" x2="-24" y2="-14" stroke="#d29922" stroke-width="1.2"/>
+      <!-- Vertices -->
+      <circle cx="0" cy="-54" r="2.6" fill="#58a6ff"/>
+      <circle cx="47" cy="-27" r="2.6" fill="#bc8cff"/>
+      <circle cx="47" cy="27" r="2.6" fill="#58a6ff"/>
+      <circle cx="0" cy="54" r="2.6" fill="#d29922"/>
+      <circle cx="-47" cy="27" r="2.6" fill="#58a6ff"/>
+      <circle cx="-47" cy="-27" r="2.6" fill="#bc8cff"/>
+      <circle cx="0" cy="0" r="3.2" fill="#f0f6fc"/>
+    </g>
+    <text x="92" y="164" text-anchor="middle" class="mono" font-size="10.5" fill="#79c0ff" letter-spacing="1.2">CRISPYNALE // OS</text>
+  </g>
+
+  <!-- Right Spec Sheet -->
+  <g class="mono" font-size="12.5">
+    <text x="256" y="96" fill="#58a6ff" font-weight="700">tagir<tspan fill="#6e7681">@</tspan>almaty</text>
+    <text x="256" y="112" fill="#303b4e">──────────────────────────────────────────────────────</text>
+
+    <text x="256" y="133"><tspan fill="#79c0ff" font-weight="600">origin    </tspan><tspan fill="#6e7681">:</tspan><tspan fill="#e6edf3"> Almaty, Kazakhstan (UTC+5)</tspan></text>
+    <text x="256" y="155"><tspan fill="#79c0ff" font-weight="600">education </tspan><tspan fill="#6e7681">:</tspan><tspan fill="#e6edf3"> SDU Multimedia Sciences  →  AITU MSc</tspan></text>
+    <text x="256" y="177"><tspan fill="#79c0ff" font-weight="600">focus     </tspan><tspan fill="#6e7681">:</tspan><tspan fill="#e6edf3"> Real-time 3D AI Avatars · Multilingual RAG · Systems</tspan></text>
+    <text x="256" y="199"><tspan fill="#79c0ff" font-weight="600">flagship  </tspan><tspan fill="#6e7681">:</tspan><tspan fill="#d29922"> AVARA</tspan><tspan fill="#c9d1d9"> (Nika · DAZ G9 · ARKit 52 lipsync @ 60fps)</tspan></text>
+    <text x="256" y="221"><tspan fill="#79c0ff" font-weight="600">theme     </tspan><tspan fill="#6e7681">:</tspan><tspan fill="#bc8cff"> Kazakh cultural storytelling</tspan><tspan fill="#c9d1d9"> × generative tech</tspan></text>
+    <text x="256" y="243"><tspan fill="#79c0ff" font-weight="600">motto     </tspan><tspan fill="#6e7681">:</tspan><tspan fill="#8b949e"> "between creative &amp; technical — bad at both, still ships"</tspan></text>
+
+    <!-- Color Palette Swatches -->
+    <g transform="translate(256, 256)">
+      <rect x="0" y="0" width="24" height="10" rx="2.5" fill="#1f2937"/>
+      <rect x="29" y="0" width="24" height="10" rx="2.5" fill="#58a6ff"/>
+      <rect x="58" y="0" width="24" height="10" rx="2.5" fill="#bc8cff"/>
+      <rect x="87" y="0" width="24" height="10" rx="2.5" fill="#3fb950"/>
+      <rect x="116" y="0" width="24" height="10" rx="2.5" fill="#d29922"/>
+      <rect x="145" y="0" width="24" height="10" rx="2.5" fill="#f778ba"/>
+      <rect x="174" y="0" width="24" height="10" rx="2.5" fill="#79c0ff"/>
+      <rect x="203" y="0" width="24" height="10" rx="2.5" fill="#f0f6fc"/>
+    </g>
+  </g>
+</svg>
