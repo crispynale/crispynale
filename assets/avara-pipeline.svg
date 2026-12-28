@@ -1,99 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 212" width="900" height="212" role="img" aria-label="AVARA Real-Time 3D AI Avatar Architecture Pipeline">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 226" width="920" height="226" role="img" aria-label="AVARA Real-Time 3D AI Avatar Node Graph">
   <defs>
+    <linearGradient id="graphBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+
+    <linearGradient id="nodeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141c2b"/>
+      <stop offset="100%" stop-color="#0f1521"/>
+    </linearGradient>
+
+    <linearGradient id="renderNodeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#162338"/>
+      <stop offset="100%" stop-color="#101929"/>
+    </linearGradient>
+
+    <pattern id="nodeGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.7" fill="#232e42" opacity="0.75"/>
+    </pattern>
+
+    <filter id="packetGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
     <style>
       .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .flow {
-        stroke-dasharray: 5 5;
-        animation: dashFlow 1.6s linear infinite;
-      }
-      .glow-node {
-        animation: nodePulse 3.2s ease-in-out infinite;
-      }
-      @keyframes dashFlow {
-        from { stroke-dashoffset: 20; }
-        to { stroke-dashoffset: 0; }
-      }
-      @keyframes nodePulse {
-        0%, 100% { stroke-opacity: 0.95; }
-        50% { stroke-opacity: 0.45; }
+      .live-dot { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
       }
     </style>
   </defs>
 
-  <!-- Container -->
-  <rect x="1" y="1" width="898" height="210" rx="12" fill="#0d1117" stroke="#212836" stroke-width="1.2"/>
+  <!-- Node Graph Canvas -->
+  <rect x="1" y="1" width="918" height="224" rx="14" fill="url(#graphBg)" stroke="#222b3c" stroke-width="1.2"/>
+  <rect x="1" y="1" width="918" height="224" rx="14" fill="url(#nodeGrid)"/>
 
-  <!-- Header -->
-  <text x="24" y="28" class="mono" font-size="11" fill="#58a6ff" letter-spacing="1.1">SYSTEM_GRAPH // AVARA REAL-TIME AVATAR PIPELINE</text>
-  <rect x="738" y="13" width="138" height="22" rx="5" fill="#131c2b" stroke="#26354d" stroke-width="1"/>
-  <text x="807" y="27.5" text-anchor="middle" class="mono" font-size="10.5" fill="#3fb950">SOLO BUILD · 60 FPS</text>
-  <line x1="20" y1="44" x2="880" y2="44" stroke="#1d2533" stroke-width="1"/>
+  <!-- Header Strip -->
+  <circle cx="28" cy="24" r="3.8" fill="#56d364" class="live-dot"/>
+  <text x="40" y="28" class="mono" font-size="11" fill="#79c0ff" letter-spacing="1.1">NODE_GRAPH // AVARA REAL-TIME AVATAR PIPELINE</text>
+  <rect x="752" y="13" width="144" height="22" rx="6" fill="#121c2c" stroke="#24354e" stroke-width="1"/>
+  <text x="824" y="27.5" text-anchor="middle" class="mono" font-size="10.2" fill="#56d364">SOLO BUILD · 60 FPS</text>
+  <line x1="20" y1="45" x2="900" y2="45" stroke="#1c2536" stroke-width="1"/>
 
-  <!-- Animated Connecting Arrows -->
-  <g fill="none" stroke-width="1.6">
-    <line x1="170" y1="102" x2="198" y2="102" stroke="#58a6ff" class="flow"/>
-    <polygon points="198,98 205,102 198,106" fill="#58a6ff"/>
+  <!-- Curved Node Wires (Houdini / Blender Shader Graph style) -->
+  <g fill="none" stroke-width="1.6" stroke-linecap="round">
+    <path id="wire1" d="M 174 106 C 188 106, 192 106, 206 106" stroke="#2c4466"/>
+    <path id="wire2" d="M 352 106 C 366 106, 370 106, 384 106" stroke="#423266"/>
+    <path id="wire3" d="M 530 106 C 544 106, 548 106, 562 106" stroke="#594524"/>
+    <path id="wire4" d="M 708 106 C 722 106, 726 106, 740 106" stroke="#25543c"/>
+  </g>
 
-    <line x1="345" y1="102" x2="373" y2="102" stroke="#bc8cff" class="flow"/>
-    <polygon points="373,98 380,102 373,106" fill="#bc8cff"/>
-
-    <line x1="520" y1="102" x2="548" y2="102" stroke="#d29922" class="flow"/>
-    <polygon points="548,98 555,102 548,106" fill="#d29922"/>
-
-    <line x1="695" y1="102" x2="723" y2="102" stroke="#3fb950" class="flow"/>
-    <polygon points="723,98 730,102 723,106" fill="#3fb950"/>
+  <!-- Animated Glowing Data Packets Traveling Along Wires -->
+  <g filter="url(#packetGlow)">
+    <circle r="3" fill="#58a6ff">
+      <animateMotion dur="1.8s" repeatCount="indefinite" path="M 174 106 L 206 106"/>
+    </circle>
+    <circle r="3" fill="#d2a8ff">
+      <animateMotion dur="1.8s" begin="0.45s" repeatCount="indefinite" path="M 352 106 L 384 106"/>
+    </circle>
+    <circle r="3" fill="#e3b341">
+      <animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M 530 106 L 562 106"/>
+    </circle>
+    <circle r="3" fill="#56d364">
+      <animateMotion dur="1.8s" begin="1.35s" repeatCount="indefinite" path="M 708 106 L 740 106"/>
+    </circle>
   </g>
 
   <!-- Node 1: INPUT -->
-  <g transform="translate(24, 62)">
-    <rect x="0" y="0" width="146" height="80" rx="9" fill="#121824" stroke="#2a3a52" stroke-width="1.1"/>
-    <text x="12" y="20" class="mono" font-size="9.5" fill="#58a6ff" letter-spacing="0.8">01 · INPUT</text>
-    <text x="12" y="42" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">Voice &amp; Text</text>
-    <text x="12" y="61" class="mono" font-size="9.5" fill="#8b949e">Azure STT · Web Audio</text>
+  <g transform="translate(24, 64)">
+    <rect x="0" y="0" width="150" height="84" rx="10" fill="url(#nodeFill)" stroke="#2b3d57" stroke-width="1.1"/>
+    <path d="M0 10 C0 4.5 4.5 0 10 0 H140 C145.5 0 150 4.5 150 10 V24 H0 Z" fill="#172336"/>
+    <text x="12" y="15.5" class="mono" font-size="9.2" fill="#79c0ff" letter-spacing="0.8">01 · INPUT</text>
+    <text x="12" y="47" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">Voice &amp; Text</text>
+    <text x="12" y="67" class="mono" font-size="9.5" fill="#8b949e">Azure STT · Web Audio</text>
+    <!-- Output socket -->
+    <circle cx="150" cy="42" r="4" fill="#0b0f17" stroke="#58a6ff" stroke-width="1.6"/>
   </g>
 
-  <!-- Node 2: RAG -->
-  <g transform="translate(205, 62)">
-    <rect x="0" y="0" width="140" height="80" rx="9" fill="#121824" stroke="#3c2f5c" stroke-width="1.1"/>
-    <text x="12" y="20" class="mono" font-size="9.5" fill="#bc8cff" letter-spacing="0.8">02 · RETRIEVAL</text>
-    <text x="12" y="42" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">Hybrid RAG</text>
-    <text x="12" y="61" class="mono" font-size="9.5" fill="#8b949e">BM25 + E5 · RU/EN/KK</text>
+  <!-- Node 2: HYBRID RAG -->
+  <g transform="translate(206, 64)">
+    <rect x="0" y="0" width="146" height="84" rx="10" fill="url(#nodeFill)" stroke="#3f3160" stroke-width="1.1"/>
+    <path d="M0 10 C0 4.5 4.5 0 10 0 H136 C141.5 0 146 4.5 146 10 V24 H0 Z" fill="#1f1a33"/>
+    <text x="12" y="15.5" class="mono" font-size="9.2" fill="#d2a8ff" letter-spacing="0.8">02 · RETRIEVAL</text>
+    <text x="12" y="47" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">Hybrid RAG</text>
+    <text x="12" y="67" class="mono" font-size="9.5" fill="#8b949e">BM25 + E5 · RU/EN/KK</text>
+    <!-- Sockets -->
+    <circle cx="0" cy="42" r="4" fill="#0b0f17" stroke="#58a6ff" stroke-width="1.6"/>
+    <circle cx="146" cy="42" r="4" fill="#0b0f17" stroke="#d2a8ff" stroke-width="1.6"/>
   </g>
 
   <!-- Node 3: LLM CORE -->
-  <g transform="translate(380, 62)">
-    <rect x="0" y="0" width="140" height="80" rx="9" fill="#121824" stroke="#4a3b22" stroke-width="1.1"/>
-    <text x="12" y="20" class="mono" font-size="9.5" fill="#d29922" letter-spacing="0.8">03 · REASONING</text>
-    <text x="12" y="42" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">LLM Core</text>
-    <text x="12" y="61" class="mono" font-size="9.2" fill="#8b949e">GPT-4o · Ollama · RBAC</text>
+  <g transform="translate(384, 64)">
+    <rect x="0" y="0" width="146" height="84" rx="10" fill="url(#nodeFill)" stroke="#4f3e22" stroke-width="1.1"/>
+    <path d="M0 10 C0 4.5 4.5 0 10 0 H136 C141.5 0 146 4.5 146 10 V24 H0 Z" fill="#261f14"/>
+    <text x="12" y="15.5" class="mono" font-size="9.2" fill="#e3b341" letter-spacing="0.8">03 · REASONING</text>
+    <text x="12" y="47" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">LLM Core</text>
+    <text x="12" y="67" class="mono" font-size="9.2" fill="#8b949e">GPT-4o · Ollama · RBAC</text>
+    <!-- Sockets -->
+    <circle cx="0" cy="42" r="4" fill="#0b0f17" stroke="#d2a8ff" stroke-width="1.6"/>
+    <circle cx="146" cy="42" r="4" fill="#0b0f17" stroke="#e3b341" stroke-width="1.6"/>
   </g>
 
-  <!-- Node 4: SPEECH & VISEMES -->
-  <g transform="translate(555, 62)">
-    <rect x="0" y="0" width="140" height="80" rx="9" fill="#121824" stroke="#244735" stroke-width="1.1"/>
-    <text x="12" y="20" class="mono" font-size="9.5" fill="#3fb950" letter-spacing="0.8">04 · SYNTHESIS</text>
-    <text x="12" y="42" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">TTS + Lipsync</text>
-    <text x="12" y="61" class="mono" font-size="9.5" fill="#8b949e">ARKit 52 Blendshapes</text>
+  <!-- Node 4: SYNTHESIS -->
+  <g transform="translate(562, 64)">
+    <rect x="0" y="0" width="146" height="84" rx="10" fill="url(#nodeFill)" stroke="#244a37" stroke-width="1.1"/>
+    <path d="M0 10 C0 4.5 4.5 0 10 0 H136 C141.5 0 146 4.5 146 10 V24 H0 Z" fill="#13261d"/>
+    <text x="12" y="15.5" class="mono" font-size="9.2" fill="#56d364" letter-spacing="0.8">04 · SYNTHESIS</text>
+    <text x="12" y="47" class="sans" font-size="13.5" font-weight="600" fill="#f0f6fc">TTS + Lipsync</text>
+    <text x="12" y="67" class="mono" font-size="9.5" fill="#8b949e">ARKit 52 Blendshapes</text>
+    <!-- Sockets -->
+    <circle cx="0" cy="42" r="4" fill="#0b0f17" stroke="#e3b341" stroke-width="1.6"/>
+    <circle cx="146" cy="42" r="4" fill="#0b0f17" stroke="#56d364" stroke-width="1.6"/>
   </g>
 
-  <!-- Node 5: 3D AVATAR -->
-  <g transform="translate(730, 62)">
-    <rect x="0" y="0" width="146" height="80" rx="9" fill="#131d2c" stroke="#58a6ff" stroke-width="1.3" class="glow-node"/>
-    <text x="12" y="20" class="mono" font-size="9.5" fill="#79c0ff" letter-spacing="0.8">05 · RENDER</text>
-    <text x="12" y="42" class="sans" font-size="13.5" font-weight="700" fill="#f0f6fc">Nika 3D Avatar</text>
-    <text x="12" y="61" class="mono" font-size="9.5" fill="#9ecbff">DAZ G9 · Three.js R3F</text>
+  <!-- Node 5: 3D RENDER -->
+  <g transform="translate(740, 64)">
+    <rect x="0" y="0" width="156" height="84" rx="10" fill="url(#renderNodeFill)" stroke="#58a6ff" stroke-width="1.4"/>
+    <path d="M0 10 C0 4.5 4.5 0 10 0 H146 C151.5 0 156 4.5 156 10 V24 H0 Z" fill="#1c304d"/>
+    <text x="12" y="15.5" class="mono" font-size="9.2" fill="#9ecbff" letter-spacing="0.8">05 · OUTPUT</text>
+    <text x="12" y="47" class="sans" font-size="13.5" font-weight="700" fill="#f0f6fc">Nika 3D Avatar</text>
+    <text x="12" y="67" class="mono" font-size="9.5" fill="#9ecbff">DAZ G9 · Three.js R3F</text>
+    <!-- Input socket -->
+    <circle cx="0" cy="42" r="4" fill="#0b0f17" stroke="#56d364" stroke-width="1.6"/>
   </g>
 
-  <!-- Bottom Recognition / Deployment Strip -->
-  <line x1="20" y1="160" x2="880" y2="160" stroke="#1d2533" stroke-width="1"/>
+  <!-- Recognition & Deployment Bar -->
+  <line x1="20" y1="168" x2="900" y2="168" stroke="#1c2536" stroke-width="1"/>
 
-  <rect x="24" y="172" width="286" height="24" rx="5" fill="#161b22" stroke="#3b2f1b" stroke-width="1"/>
-  <text x="167" y="187.5" text-anchor="middle" class="mono" font-size="10.5" fill="#e3b341">★ Top 10 · Red Bull Basement KZ 2026</text>
+  <rect x="24" y="182" width="286" height="26" rx="6" fill="#141923" stroke="#3f311b" stroke-width="1"/>
+  <text x="167" y="198.5" text-anchor="middle" class="mono" font-size="10.5" fill="#e3b341">★ Top 10 · Red Bull Basement KZ 2026</text>
 
-  <rect x="322" y="172" width="268" height="24" rx="5" fill="#161b22" stroke="#22354f" stroke-width="1"/>
-  <text x="456" y="187.5" text-anchor="middle" class="mono" font-size="10.5" fill="#79c0ff">◆ Top 2 · Decentrathon 5.0 GovTech</text>
+  <rect x="322" y="182" width="276" height="26" rx="6" fill="#141923" stroke="#223654" stroke-width="1"/>
+  <text x="460" y="198.5" text-anchor="middle" class="mono" font-size="10.5" fill="#79c0ff">◆ Top 2 · Decentrathon 5.0 GovTech</text>
 
-  <rect x="602" y="172" width="274" height="24" rx="5" fill="#161b22" stroke="#213a2c" stroke-width="1"/>
-  <text x="739" y="187.5" text-anchor="middle" class="mono" font-size="10.5" fill="#56d364">⬡ Web App + Chrome MV3 Widget</text>
+  <rect x="610" y="182" width="286" height="26" rx="6" fill="#141923" stroke="#203b2c" stroke-width="1"/>
+  <text x="753" y="198.5" text-anchor="middle" class="mono" font-size="10.5" fill="#56d364">⬡ Web App + Chrome MV3 Widget</text>
 </svg>
