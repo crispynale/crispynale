@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/hero-banner.webp" alt="crispynale — 3D Blender Banner" width="100%" />
+  <img src="./assets/ytban-hero.webp" alt="crispynale — 3D Blender Banner" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/director-dossier.svg" alt="Tagir Suleimanov — Director Dossier & Timeline" width="100%" />
+  <img src="./assets/profile-bento.svg" alt="Tagir Suleimanov — Visual Artist & AI Systems Developer (Astana)" width="100%" />
 </div>
 
 <br/>
